@@ -1,4 +1,4 @@
-# n8n-nodes-apimodels
+# @apimodels/n8n-nodes-apimodels
 
 This is the official n8n community node for [APIMODELS](https://apimodels.app). It lets you generate AI videos, 8K RGBA images, natural speech audio, and multimodal chat completions across 195+ frontier AI models in your n8n workflows and AI Agents using a single API key and unified USD balance.
 
@@ -19,7 +19,7 @@ This is the official n8n community node for [APIMODELS](https://apimodels.app). 
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation:
 
 1. In your n8n instance, open **Settings > Community Nodes**.
-2. Click **Install** and enter `n8n-nodes-apimodels`.
+2. Click **Install** and enter `@apimodels/n8n-nodes-apimodels`.
 3. Acknowledge the community node prompt and click **Install**.
 
 ## Operations

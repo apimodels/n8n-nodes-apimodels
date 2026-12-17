@@ -1,6 +1,9 @@
 {
-	"name": "n8n-nodes-apimodels",
+	"name": "@apimodels/n8n-nodes-apimodels",
 	"version": "0.1.0",
+	"publishConfig": {
+		"access": "public"
+	},
 	"description": "Official APIMODELS node for n8n: generate AI videos (Kling 4.5, PixVerse V7, Seedance 2.6, HappyWan, Wan 3.0 Spicy), 8K RGBA images (Nano Banana 3, Seedream 5.5), speech, and multimodal chat with one API key.",
 	"license": "MIT",
 	"homepage": "https://apimodels.app",
