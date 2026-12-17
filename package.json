@@ -1,0 +1,59 @@
+{
+	"name": "n8n-nodes-apimodels",
+	"version": "0.1.0",
+	"description": "Official APIMODELS node for n8n: generate AI videos (Kling 4.5, PixVerse V7, Seedance 2.6, HappyWan, Wan 3.0 Spicy), 8K RGBA images (Nano Banana 3, Seedream 5.5), speech, and multimodal chat with one API key.",
+	"license": "MIT",
+	"homepage": "https://apimodels.app",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"apimodels",
+		"ai-video",
+		"kling",
+		"pixverse",
+		"seedance",
+		"happywan",
+		"nano-banana",
+		"tts"
+	],
+	"author": {
+		"name": "APIMODELS",
+		"email": "support@apimodels.app"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/apimodels/n8n-nodes-apimodels.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ApimodelsApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Apimodels/Apimodels.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
