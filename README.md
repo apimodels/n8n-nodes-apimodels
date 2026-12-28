@@ -1,5 +1,7 @@
 # @apimodels/n8n-nodes-apimodels
 
+[![APIMODELS 30d Reliability](https://apimodels.app/api/v1/badge/overall.svg)](https://apimodels.app/reliability) [![Kling 4.5 Rate & Status](https://apimodels.app/api/v1/badge/kling-4.5.svg)](https://apimodels.app/models/kling-4.5) [![Seedance 2.0 Mini](https://apimodels.app/api/v1/badge/seedance-2.0-mini.svg)](https://apimodels.app/access/seedance-2-0-mini-fast-api) [![Nano Banana 3](https://apimodels.app/api/v1/badge/nano-banana-3.svg)](https://apimodels.app/models/nano-banana-3) [![GPT-6 Luna](https://apimodels.app/api/v1/badge/gpt-6-luna.svg)](https://apimodels.app/models/gpt-6-luna)
+
 This is the official n8n community node for [APIMODELS](https://apimodels.app). It lets you generate AI videos, 8K RGBA images, natural speech audio, and multimodal chat completions across 195+ frontier AI models in your n8n workflows and AI Agents using a single API key and unified USD balance.
 
 [APIMODELS](https://apimodels.app) provides commercial REST endpoints for **Kling 4.5**, **PixVerse V7**, **HappyWan (Wan 4.0)**, **Seedance 2.5 / 2.6**, **Wan 3.0 Spicy**, **Nano Banana 3**, **Seedream 5.5**, **SparkVoice 1.0**, and **Seed Audio 1.5** with multi-upstream failover and `$0.00` billing on failed tasks.
